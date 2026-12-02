@@ -6,3 +6,5 @@ publish.workspace = true
 description = "Shared contract types and schema versions between ro-suite and standalone ro-core."
 
 [dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
