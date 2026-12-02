@@ -1,0 +1,8 @@
+[package]
+name = "suite-contracts"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Shared contract types and schema versions between ro-suite and standalone ro-core."
+
+[dependencies]
